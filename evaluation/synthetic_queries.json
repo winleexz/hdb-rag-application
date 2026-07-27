@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "complexity": "Simple",
+    "primary_doc_title": "Application for an HDB Flat Eligibility (HFE) Letter",
+    "query": "Do I need a valid HDB Flat Eligibility (HFE) letter to apply for a new flat from HDB?",
+    "expected_ground_truth": "Yes, you must have a valid HFE letter when you apply to buy a flat from HDB.",
+    "context_snippet": "You must have a valid HFE letter when you apply to buy a flat from HDB."
+  },
+  {
+    "id": 2,
+    "complexity": "Complex",
+    "primary_doc_title": "Application for an HDB Flat Eligibility (HFE) Letter",
+    "query": "If I completed Step 1 of the HFE letter application in May 2023 and proceed with Step 2 in June 2023, what do I need to do?",
+    "expected_ground_truth": "You will need to update the employment and income details of all persons listed in the application.",
+    "context_snippet": "If you can, complete both steps within the same calendar month. Otherwise, you will need to update the employment and income details of all persons listed in the application."
+  },
+  {
+    "id": 3,
+    "complexity": "Simple",
+    "primary_doc_title": "Income Guidelines and Documents for HFE Letter Application",
+    "query": "What is the period of income assessment for the HFE letter application?",
+    "expected_ground_truth": "12 months",
+    "context_snippet": "Period of income assessment: 12 months"
+  },
+  {
+    "id": 4,
+    "complexity": "Complex",
+    "primary_doc_title": "Income Guidelines and Documents for HFE Letter Application",
+    "query": "If I submit my HFE letter application in June 2024 and I was on no-pay leave for 3 months during the assessment period, how will my average gross monthly income be calculated?",
+    "expected_ground_truth": "The average gross monthly income will be the total income earned for the 9 months (12 months - 3 months of no-pay leave) divided by 9.",
+    "context_snippet": "For employed persons, the number of months worked will exclude months on no-pay leave (treated as unemployment) or from employment commencement during the assessment period. For example, if you worked for 10 months during the income assessment period, your average income earned will be the total income earned for the 10 months divided by 10."
+  },
+  {
+    "id": 5,
+    "complexity": "Simple",
+    "primary_doc_title": "Couples and Families",
+    "query": "What is the minimum age requirement for a couple to apply for an HDB flat?",
+    "expected_ground_truth": "At least 21 years old",
+    "context_snippet": "Age: At least 21 years old"
+  },
+  {
+    "id": 6,
+    "complexity": "Complex",
+    "primary_doc_title": "Couples and Families",
+    "query": "If a couple, both aged 55 and above, owns a private residential property and wants to buy a short-lease 2-room Flexi flat from HDB, what are the conditions they need to meet regarding the disposal of their private residential property?",
+    "expected_ground_truth": "They must dispose of their interest in the private residential property, based on the legal completion of the disposal, within 6 months of the completion of the flat purchase.",
+    "context_snippet": "For example, if the flat purchase was completed on 1 July 2024, the legal completion of the private residential property sale must be on or before 31 December 2024."
+  },
+  {
+    "id": 7,
+    "complexity": "Simple",
+    "primary_doc_title": "CPF Housing Grants for Families Buying Resale Flats",
+    "query": "What is the maximum amount of CPF Housing Grant for a first-timer SC/SC couple buying a 4-room resale flat?",
+    "expected_ground_truth": "$80,000",
+    "context_snippet": "First-timer households Buying a 2- to 4-room resale flat: SC/ SC: $80,000"
+  },
+  {
+    "id": 8,
+    "complexity": "Complex",
+    "primary_doc_title": "CPF Housing Grants for Families Buying Resale Flats",
+    "query": "If a first-timer SC/SPR couple with a monthly household income of $15,000 buys a 5-room resale flat, and the SC spouse has previously received a Singles Grant, what is the total amount of CPF Housing Grant they can receive, and how is it distributed?",
+    "expected_ground_truth": "The total amount of CPF Housing Grant they can receive is $40,000 (Family Grant) + up to $15,000 (Top-Up Grant) = up to $55,000. The grant will be credited to the CPF Ordinary Accounts of the SC and SPR members of the core family nucleus.",
+    "context_snippet": "First-timer and second-timer couples Buying a 5-room or bigger resale flat: $25,000. The Top-Up Grant amount is up to: The difference between the prevailing Family Grant and the Singles Grant that you have previously received for your resale flat; or $15,000 if you have bought a 2-room Flexi flat from HDB. If your household is eligible for the Family Grant or Top-Up Grant, first-timer SC and SPR members (if any) of the core family nucleus will receive the grant based on their eligible share. It will be credited into their CPF Ordinary Accounts."
+  },
+  {
+    "id": 9,
+    "complexity": "Simple",
+    "primary_doc_title": "Enhanced CPF Housing Grant for Families",
+    "query": "What is the maximum Enhanced CPF Housing Grant (EHG) amount for first-timer families buying a new or resale flat?",
+    "expected_ground_truth": "The maximum Enhanced CPF Housing Grant (EHG) for first-timer families buying a new or resale flat is up to $120,000.",
+    "context_snippet": "From 20 August 2024, first-timer families may qualify for an EHG of up to $120,000, while a couple comprising a first-timer and second-timer may qualify for an EHG (Singles) of up to $60,000."
+  },
+  {
+    "id": 10,
+    "complexity": "Complex",
+    "primary_doc_title": "Enhanced CPF Housing Grant for Families",
+    "query": "If a first-timer family has a household income of $8,500 and the youngest core member is 30 years old, what is the maximum EHG they can receive for a resale flat with a remaining lease of 30 years?",
+    "expected_ground_truth": "The family can receive the full EHG amount of up to $120,000 because their household income is below the $9,000 ceiling, and the flat has a remaining lease of 30 years, which is more than 20 years and sufficient to cover the youngest core member to the age of 95.",
+    "context_snippet": "For first-timer households: The average gross monthly household income (all applicants and occupiers) for the months worked during the 12-month period must not exceed $9,000. Flat must have sufficient remaining lease to cover the youngest core member(s) to the age of 95 to qualify for the full EHG amount. Otherwise, the EHG amount will be pro-rated."
+  },
+  {
+    "id": 11,
+    "complexity": "Simple",
+    "primary_doc_title": "Proximity Housing Grant for Families Buying Resale Flats",
+    "query": "How much is the Proximity Housing Grant if I buy a resale flat to live with my parents?",
+    "expected_ground_truth": "$30,000",
+    "context_snippet": "If you are buying a resale flat to live with your parents/ child, you may apply for the following Proximity Housing Grant (PHG): - $30,000 to live with your parents/ child"
+  },
+  {
+    "id": 12,
+    "complexity": "Complex",
+    "primary_doc_title": "Proximity Housing Grant for Families Buying Resale Flats",
+    "query": "Can I apply for the Proximity Housing Grant if I am a single child over 35 years old and my parents live in a private residential property within 4km of the resale flat I intend to buy?",
+    "expected_ground_truth": "Yes, you can apply for the Proximity Housing Grant (PHG) of $20,000 if you are a single child over 35 years old and your parents live in a private residential property within 4km of the resale flat you intend to buy. Your parents must own and live in the private residential property, or live in a private residential property owned and lived in by their immediate family members.",
+    "context_snippet": "Single Child: Age: 35 years old or above, Citizenship: At least an SPR, Marital status: Unmarried, widowed or divorced, Proximity condition: Your parents/ child live in an HDB flat or private residential property that is within 4 km of the resale flat you intend to buy. Your parents'/ child's NRIC must reflect the address of the HDB flat or private residential property that they are living in, and they must observe the proximity rule during the MOP after the flat purchase. Property types that parents/ child lives in: Private residential property: Your parents/ child must own and live in the private residential property, or live in a private residential property owned and lived in by their immediate family members."
+  },
+  {
+    "id": 13,
+    "complexity": "Simple",
+    "primary_doc_title": "Step-Up CPF Housing Grant for Families",
+    "query": "What is the amount of the Step-Up CPF Housing Grant for families?",
+    "expected_ground_truth": "$15,000",
+    "context_snippet": "If you and your family are second-timer applicants, you may apply for the Step-Up CPF Housing Grant of $15,000 to help with your new or resale flat purchase."
+  },
+  {
+    "id": 14,
+    "complexity": "Complex",
+    "primary_doc_title": "Step-Up CPF Housing Grant for Families",
+    "query": "If a family currently owns a 2-room unclassified flat in a non-mature estate bought from HDB after October 1995, what are the eligible flat types they can purchase next and what are the conditions they must meet to qualify for the Step-Up CPF Housing Grant?",
+    "expected_ground_truth": "The family can purchase a 3-room Standard flat or a 3-room unclassified flat in a non-mature estate from HDB or on the open market. They must meet the following conditions: have worked continuously for at least 12 months, 2 months before the HFE letter application; be working at the time of the HFE letter application; have an average gross monthly household income of no more than $7,000; and the flat must have a remaining lease of more than 20 years, sufficient to cover the youngest core member(s) to the age of 95.",
+    "context_snippet": "2-room unclassified [1] flat in a non-mature estate that is: Bought from HDB after October 1995 or Bought on the open market with CPF housing grant(s) | 3-room Standard flat or 3-room unclassified [1] flat in a non-mature estate from HDB or on the open market | ... | Employment | You and/ or your core member(s) must: Have worked continuously for at least 12 months, 2 months before the HFE letter application; and Be working at the time of the HFE letter application | Monthly household income ceiling | The average gross monthly household income (all applicants and occupiers) for the months worked during the 12-month period must not exceed $7,000. | Remaining lease of next flat (applicable to resale flats) | More than 20 years Flat must have sufficient remaining lease to cover the youngest core member(s) to the age of 95"
+  },
+  {
+    "id": 15,
+    "complexity": "Simple",
+    "primary_doc_title": "Housing Loan",
+    "query": "What are the different options for taking a housing loan in Singapore?",
+    "expected_ground_truth": "You can take a housing loan from HDB or from financial institutions.",
+    "context_snippet": "Understand the different terms and considerations between taking a housing loan from HDB and the financial institutions, and make an informed housing and financing decision."
+  },
+  {
+    "id": 16,
+    "complexity": "Complex",
+    "primary_doc_title": "Housing Loan",
+    "query": "If I am considering a housing loan, what factors should I take into account when deciding between HDB and financial institutions?",
+    "expected_ground_truth": "You should consider the different terms and considerations between taking a housing loan from HDB and financial institutions to make an informed housing and financing decision.",
+    "context_snippet": "Understand the different terms and considerations between taking a housing loan from HDB and the financial institutions, and make an informed housing and financing decision."
+  },
+  {
+    "id": 17,
+    "complexity": "Simple",
+    "primary_doc_title": "Housing Loan from Financial Institutions",
+    "query": "What is the maximum Loan-to-Value (LTV) limit for a new HDB flat?",
+    "expected_ground_truth": "Up to 75% of the flat purchase price",
+    "context_snippet": "LTV Limit: Up to 75% of the flat purchase price"
+  },
+  {
+    "id": 18,
+    "complexity": "Complex",
+    "primary_doc_title": "Housing Loan from Financial Institutions",
+    "query": "If I have an outstanding housing loan and I want to buy a resale flat with a remaining lease of 30 years, what are the conditions I need to meet for the Loan-to-Value (LTV) limit?",
+    "expected_ground_truth": "FIs may have restrictions for purchase of flats with shorter remaining leases; and/ or if your repayment period exceeds 25 years or you have additional housing loan(s)",
+    "context_snippet": "Conditions: FIs may have restrictions for purchase of flats with shorter remaining leases; and/ or if your repayment period exceeds 25 years or you have additional housing loan(s)"
+  },
+  {
+    "id": 19,
+    "complexity": "Simple",
+    "primary_doc_title": "Housing Loan from HDB",
+    "query": "What is the maximum average gross monthly household income for a family to be eligible for an HDB housing loan?",
+    "expected_ground_truth": "$14,000",
+    "context_snippet": "Your average gross monthly household income must not exceed: $14,000 for families"
+  },
+  {
+    "id": 20,
+    "complexity": "Complex",
+    "primary_doc_title": "Housing Loan from HDB",
+    "query": "Can a 55-year-old Singapore citizen apply for an HDB housing loan to purchase a 2-room Flexi flat on a short lease, and if not, what are the alternatives?",
+    "expected_ground_truth": "No, housing loan is not available for the purchase of 2-room Flexi flats on short lease. The alternatives are to pay for the flat purchase using cash and/or CPF Ordinary Account savings.",
+    "context_snippet": "Singapore citizens aged 55 and above : you are not applying for a 2-room Flexi flat on short lease [1] . Housing loan is not available for the purchase of 2-room Flexi flats on short lease or Community Care Apartments. You must pay for the flat purchase using cash and/ or CPF Ordinary Account savings."
+  },
+  {
+    "id": 21,
+    "complexity": "Simple",
+    "primary_doc_title": "Seniors",
+    "query": "Can I buy a short-lease 2-room Flexi flat if I am 55 years old and a Singapore Citizen?",
+    "expected_ground_truth": "Yes, you can buy a short-lease 2-room Flexi flat if you are 55 years old and a Singapore Citizen.",
+    "context_snippet": "You may buy a short-lease 2-room Flexi flat or Community Care Apartment from HDB. All buyers and their spouses must be at least 55 years old at the time of HFE letter application."
+  },
+  {
+    "id": 22,
+    "complexity": "Complex",
+    "primary_doc_title": "Seniors",
+    "query": "If I am a 55-year-old Singapore Citizen and my non-resident spouse and I own a private property, can we buy a Community Care Apartment, and what additional amount will we need to pay?",
+    "expected_ground_truth": "You can buy a Community Care Apartment, but you must dispose of your private property within 6 months of completing the flat purchase. Additionally, you will need to pay the lower of the resale levy payable or $30,000, pro-rated according to the lease chosen.",
+    "context_snippet": "If you or any person listed in the HFE letter application owns or has an interest in any local or overseas private residential property, you must dispose of your interest in the private residential property, based on the legal completion of the disposal, within 6 months of the completion of the flat purchase. Second-timer families will pay the lower of the resale levy payable or $30,000, to be pro-rated according to the lease chosen."
+  },
+  {
+    "id": 23,
+    "complexity": "Simple",
+    "primary_doc_title": "Singles",
+    "query": "What is the minimum age requirement for a single person to buy a resale flat in Singapore?",
+    "expected_ground_truth": "At least 35 years old (unmarried or divorced) At least 21 years old (widowed or an orphan [3])",
+    "context_snippet": "Age: New flat: At least 35 years old Resale flat: At least 35 years old (unmarried or divorced) At least 21 years old (widowed or an orphan [3])"
+  },
+  {
+    "id": 24,
+    "complexity": "Complex",
+    "primary_doc_title": "Singles",
+    "query": "If I am a 40-year-old single Singapore citizen with a monthly household income of $8,000 and I own a non-residential property, can I apply for a 2-room Flexi flat from HDB? If so, what are the conditions I need to meet?",
+    "expected_ground_truth": "Yes, you can apply for a 2-room Flexi flat from HDB. You must dispose of your non-residential property at least 30 months before applying for an HFE letter. Additionally, your household income must not exceed $7,000 to qualify for the 2-room Flexi flat (99-year lease).",
+    "context_snippet": "Monthly household income ceiling: Total income of all persons listed in the HFE letter application. 2-room Flexi flat (99-year lease) and 2-room resale Prime flats: $7,000. Non-residential property: All applicants and occupiers listed in the HFE letter application can, as a household, own or have an interest in up to 1 non-residential property at HFE letter application. Households who own or have an interest in more than 1 non-residential property must dispose of the other non-residential properties at least 30 months (counted from the legal completion date of the disposal of the interest) before applying for an HFE letter."
+  },
+  {
+    "id": 25,
+    "complexity": "Simple",
+    "primary_doc_title": "CPF Housing Grant for Singles Buying Resale Flats",
+    "query": "How much CPF Housing Grant can I get if I am a first-timer Singapore Citizen buying a 3-room resale flat on my own?",
+    "expected_ground_truth": "$40,000",
+    "context_snippet": "If you are a first-timer Singapore Citizen (SC) and buying a resale flat on your own, you may qualify for a Singles Grant of $40,000 for the purchase of a 2- to 4- room resale flat."
+  },
+  {
+    "id": 26,
+    "complexity": "Complex",
+    "primary_doc_title": "CPF Housing Grant for Singles Buying Resale Flats",
+    "query": "If I am a first-timer Singapore Citizen aged 35 and buying a 5-room resale flat with my non-resident spouse, what is the total CPF Housing Grant I can receive, and what are the conditions I need to meet?",
+    "expected_ground_truth": "You may be eligible for a Singles Grant of $25,000 for a 5-room or bigger resale flat. The conditions you need to meet include being a first-timer applicant, having a household income not exceeding $14,000, and not owning or having an interest in any private residential property in the last 30 months.",
+    "context_snippet": "If you are buying with your non-resident spouse, you may be eligible for a Singles Grant of $25,000 for a 5-room or bigger resale flat. You and/ or your core member(s) must be a first-timer applicant to receive a housing grant. First-timer applicants must not have taken a housing subsidy before. Your average gross monthly household income must not exceed $14,000 if purchasing a flat with your family or other singles. All applicants and occupiers listed in the HFE letter application must not own or have an interest in any local or overseas private residential property; and must not have disposed of any private residential property in the last 30 months, from the legal completion date, before the HFE letter application."
+  },
+  {
+    "id": 27,
+    "complexity": "Simple",
+    "primary_doc_title": "Enhanced CPF Housing Grant for Singles",
+    "query": "What is the maximum amount of Enhanced CPF Housing Grant (EHG) for a first-timer single buying a flat on their own?",
+    "expected_ground_truth": "$60,000",
+    "context_snippet": "From 20 August 2024, first-timer singles may qualify for an EHG (Singles) of up to $60,000."
+  },
+  {
+    "id": 28,
+    "complexity": "Complex",
+    "primary_doc_title": "Enhanced CPF Housing Grant for Singles",
+    "query": "If a first-timer single aged 35 and above is buying a resale flat with their non-resident spouse, what are the eligibility conditions for the Enhanced CPF Housing Grant (EHG)?",
+    "expected_ground_truth": "The household must meet the following conditions: 1) The average gross monthly household income must not exceed $9,000, with half of the average gross monthly household income not exceeding $4,500. 2) The applicant and/or core member(s) must have worked continuously for at least 12 months, 2 months before the HFE letter application, and be working at the time of the HFE letter application. 3) The flat must have a remaining lease of more than 20 years. 4) The applicant and spouse must not own or have an interest in any local or overseas private residential property, and must not have disposed of any private residential property in the last 30 months.",
+    "context_snippet": "If you are buying a resale flat, you must first qualify for the [CPF Housing Grant for Resale Flats (Singles)](https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/singles/cpf-housing-grant) before you may be eligible for the EHG. You may also apply for the [Proximity Housing Grant (PHG) (Singles)](https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/singles/proximity-housing-grant) if you meet the eligibility conditions. ... The average gross monthly household income (all applicants and occupiers) for the months worked during the 12 months must not exceed: $9,000 if you are buying a flat with a non-resident spouse. ... The remaining lease of the flat must be more than 20 years. ... All applicants and occupiers listed in the HFE letter application: Must not own or have an interest in any local or overseas private residential property; and Must not have disposed of any private residential property in the last 30 months, from the legal completion date, before the HFE letter application."
+  },
+  {
+    "id": 29,
+    "complexity": "Simple",
+    "primary_doc_title": "Proximity Housing Grant for Singles Buying Resale Flats",
+    "query": "How much is the Proximity Housing Grant if I buy a resale flat to live with my parents?",
+    "expected_ground_truth": "$15,000",
+    "context_snippet": "If you are buying a resale flat to live with your parents/ child, you may apply for the following Proximity Housing Grant (PHG) (Singles): $15,000 to live with your parents/ child"
+  },
+  {
+    "id": 30,
+    "complexity": "Complex",
+    "primary_doc_title": "Proximity Housing Grant for Singles Buying Resale Flats",
+    "query": "I am a 35-year-old single Singapore Citizen buying a resale flat. My parents, who are Singapore Permanent Residents, live in a private residential property. Can I apply for the Proximity Housing Grant, and what are the conditions I need to meet?",
+    "expected_ground_truth": "Yes, you can apply for the Proximity Housing Grant (PHG) of $10,000 to live near your parents. Your parents must live in the private residential property, and their NRIC must reflect the address of the property. They must also observe the proximity rule during the minimum occupation period (MOP) after the flat purchase.",
+    "context_snippet": "Your parents/ child live in an HDB flat or private residential property that is within 4 km [1] of the resale flat you intend to buy. [1] Your parents'/ child's NRIC must reflect the address of the HDB flat or private residential property that they are living in, and they must observe the proximity rule during the MOP after the flat purchase."
+  }
+]

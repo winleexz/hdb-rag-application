@@ -1,0 +1,12 @@
+# Ignore secret environment variables
+.env
+
+# Ignore persistent vector database folders
+chroma_db/
+chroma_db_bge/
+chroma_db_granite/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+.venv/
